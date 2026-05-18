@@ -11,10 +11,6 @@ INSERT INTO trainers (name, email, specialization) VALUES
 ('Chamara De Silva', 'chamara@fitcore.com', 'Strength Training'),
 ('Sachini Weerasinghe', 'sachini@fitcore.com', 'Yoga & Flexibility');
 
--- Insert Sample Discounts
-INSERT INTO discounts (member_type, default_discount, is_active) VALUES
-('PREMIUM', 10, true),
-('NEW', 0, true);
 
 -- Insert Sample Payments
 INSERT INTO payments (invoice_id, member_id, trainer_id, payee_type, amount, payment_method, discount_percent, final_amount, status, payment_date, notes) VALUES
