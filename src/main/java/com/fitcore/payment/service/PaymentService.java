@@ -10,12 +10,14 @@ import org.springframework.stereotype.Service;
 import com.fitcore.payment.dto.PaymentRequestDTO;
 import com.fitcore.payment.dto.PaymentResponseDTO;
 import com.fitcore.payment.enums.PaymentStatus;
+import com.fitcore.payment.exception.ResourceNotFoundException;
 import com.fitcore.payment.model.Member;
 import com.fitcore.payment.model.Payment;
 import com.fitcore.payment.model.Trainer;
 import com.fitcore.payment.repository.MemberRepository;
 import com.fitcore.payment.repository.PaymentRepository;
 import com.fitcore.payment.repository.TrainerRepository;
+
 
 @Service
 public class PaymentService {
@@ -38,7 +40,7 @@ public class PaymentService {
 
         if (dto.getMemberId() != null) {
             Member member = memberRepository.findById(dto.getMemberId())
-                    .orElseThrow(() -> new RuntimeException("Member not found"));
+                    .orElseThrow(() -> new ResourceNotFoundException("Member not found"));
             payment.setMember(member);
 
             Integer discount = dto.getDiscountPercent() != null ?
@@ -47,7 +49,7 @@ public class PaymentService {
             payment.setDiscountPercent(discount);
         } else if (dto.getTrainerId() != null) {
             Trainer trainer = trainerRepository.findById(dto.getTrainerId())
-                    .orElseThrow(() -> new RuntimeException("Trainer not found"));
+                    .orElseThrow(() -> new ResourceNotFoundException("Trainer not found"));
             payment.setTrainer(trainer);
             payment.setDiscountPercent(0);
         }
@@ -75,13 +77,13 @@ public class PaymentService {
 
     public PaymentResponseDTO getPaymentById(Long id) {
         Payment payment = paymentRepository.findById(id)
-                .orElseThrow(() -> new RuntimeException("Payment not found"));
+                .orElseThrow(() -> new ResourceNotFoundException("Payment not found with id: " + id));
         return mapToResponseDTO(payment);
     }
 
     public PaymentResponseDTO updatePayment(Long id, PaymentRequestDTO dto) {
         Payment payment = paymentRepository.findById(id)
-                .orElseThrow(() -> new RuntimeException("Payment not found"));
+                .orElseThrow(() -> new ResourceNotFoundException("Payment not found with id: " + id));
 
         payment.setAmount(dto.getAmount());
         payment.setPaymentMethod(dto.getPaymentMethod());
@@ -98,7 +100,7 @@ public class PaymentService {
 
     public void deletePayment(Long id) {
         Payment payment = paymentRepository.findById(id)
-                .orElseThrow(() -> new RuntimeException("Payment not found"));
+                .orElseThrow(() -> new ResourceNotFoundException("Payment not found with id: " + id));
         paymentRepository.delete(payment);
     }
 

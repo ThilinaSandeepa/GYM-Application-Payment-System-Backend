@@ -1,1 +1,0 @@
-# GYM-Application-Payment-System-Backend

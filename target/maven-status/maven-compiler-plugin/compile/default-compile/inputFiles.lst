@@ -11,8 +11,6 @@ C:\Users\USER\OneDrive\Desktop\GYM Application Payment System\fitcore-project\ba
 C:\Users\USER\OneDrive\Desktop\GYM Application Payment System\fitcore-project\backend\src\main\java\com\fitcore\payment\enums\MemberType.java
 C:\Users\USER\OneDrive\Desktop\GYM Application Payment System\fitcore-project\backend\src\main\java\com\fitcore\payment\dto\InvoiceDTO.java
 C:\Users\USER\OneDrive\Desktop\GYM Application Payment System\fitcore-project\backend\src\main\java\com\fitcore\payment\enums\PaymentMethod.java
-C:\Users\USER\OneDrive\Desktop\GYM Application Payment System\fitcore-project\backend\src\main\java\com\fitcore\payment\model\Discount.java
-C:\Users\USER\OneDrive\Desktop\GYM Application Payment System\fitcore-project\backend\src\main\java\com\fitcore\payment\repository\DiscountRepository.java
 C:\Users\USER\OneDrive\Desktop\GYM Application Payment System\fitcore-project\backend\src\main\java\com\fitcore\payment\enums\PayeeType.java
 C:\Users\USER\OneDrive\Desktop\GYM Application Payment System\fitcore-project\backend\src\main\java\com\fitcore\payment\dto\PaymentResponseDTO.java
 C:\Users\USER\OneDrive\Desktop\GYM Application Payment System\fitcore-project\backend\src\main\java\com\fitcore\payment\model\Payment.java
@@ -20,10 +18,12 @@ C:\Users\USER\OneDrive\Desktop\GYM Application Payment System\fitcore-project\ba
 C:\Users\USER\OneDrive\Desktop\GYM Application Payment System\fitcore-project\backend\src\main\java\com\fitcore\payment\controller\TrainerController.java
 C:\Users\USER\OneDrive\Desktop\GYM Application Payment System\fitcore-project\backend\src\main\java\com\fitcore\payment\config\SwaggerConfig.java
 C:\Users\USER\OneDrive\Desktop\GYM Application Payment System\fitcore-project\backend\src\main\java\com\fitcore\payment\dto\PaymentRequestDTO.java
+C:\Users\USER\OneDrive\Desktop\GYM Application Payment System\fitcore-project\backend\src\main\java\com\fitcore\payment\exception\ResourceNotFoundException.java
 C:\Users\USER\OneDrive\Desktop\GYM Application Payment System\fitcore-project\backend\src\main\java\com\fitcore\payment\controller\MemberController.java
 C:\Users\USER\OneDrive\Desktop\GYM Application Payment System\fitcore-project\backend\src\main\java\com\fitcore\payment\controller\InvoiceController.java
 C:\Users\USER\OneDrive\Desktop\GYM Application Payment System\fitcore-project\backend\src\main\java\com\fitcore\payment\repository\PaymentRepository.java
 C:\Users\USER\OneDrive\Desktop\GYM Application Payment System\fitcore-project\backend\src\main\java\com\fitcore\payment\config\CorsConfig.java
+C:\Users\USER\OneDrive\Desktop\GYM Application Payment System\fitcore-project\backend\src\main\java\com\fitcore\payment\exception\GlobalExceptionHandler.java
 C:\Users\USER\OneDrive\Desktop\GYM Application Payment System\fitcore-project\backend\src\main\java\com\fitcore\payment\model\Member.java
 C:\Users\USER\OneDrive\Desktop\GYM Application Payment System\fitcore-project\backend\src\main\java\com\fitcore\payment\service\MemberService.java
 C:\Users\USER\OneDrive\Desktop\GYM Application Payment System\fitcore-project\backend\src\main\java\com\fitcore\payment\service\TrainerService.java
