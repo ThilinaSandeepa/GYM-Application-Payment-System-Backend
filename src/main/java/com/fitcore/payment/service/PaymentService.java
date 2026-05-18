@@ -1,8 +1,14 @@
 package com.fitcore.payment.service;
 
+import java.util.List;
+import java.util.Map;
+import java.util.stream.Collectors;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
 import com.fitcore.payment.dto.PaymentRequestDTO;
 import com.fitcore.payment.dto.PaymentResponseDTO;
-import com.fitcore.payment.enums.MemberType;
 import com.fitcore.payment.enums.PaymentStatus;
 import com.fitcore.payment.model.Member;
 import com.fitcore.payment.model.Payment;
@@ -10,13 +16,6 @@ import com.fitcore.payment.model.Trainer;
 import com.fitcore.payment.repository.MemberRepository;
 import com.fitcore.payment.repository.PaymentRepository;
 import com.fitcore.payment.repository.TrainerRepository;
-import org.modelmapper.ModelMapper;
-import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.stereotype.Service;
-
-import java.util.List;
-import java.util.Map;
-import java.util.stream.Collectors;
 
 @Service
 public class PaymentService {
@@ -32,9 +31,6 @@ public class PaymentService {
 
     @Autowired
     private DiscountService discountService;
-
-    @Autowired
-    private ModelMapper modelMapper;
 
     public PaymentResponseDTO createPayment(PaymentRequestDTO dto) {
         Payment payment = new Payment();
