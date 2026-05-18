@@ -1,0 +1,29 @@
+# Maven build output
+target/
+
+# Compiled Java classes
+*.class
+
+# Packaged artifacts
+*.jar
+*.war
+
+# IDE/editor files
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local environment and credentials
+application-local.properties
+
+# Logs
+*.log
+
+# Maven wrapper (ignore only if not used)
+mvnw
+mvnw.cmd
